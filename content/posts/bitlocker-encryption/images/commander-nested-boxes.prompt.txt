@@ -1,0 +1,55 @@
+# commander-nested-boxes
+# 2026-12-23 · 프롬프트만 써뒀다. 그림은 아직 없다 (이미지 생성 한도를 다 써서 미뤘다)
+#
+# 네 번째 글 「BitLocker 는 문을 잠그는 줄 알았습니다」 「열쇠는 디스크 안에 들어 있었습니다」.
+# "상자만 바꿔 끼웁니다" 문단 바로 뒤에 들어간다.
+#
+# 본문의 말을 그대로 그린다 — 상자는 겹겹이고, 맨 바깥 상자를 여는 것은 디스크 밖에 있다.
+# 유리 상자 안에 작은 유리 상자, 그 안에 열쇠. 바깥 상자의 열쇠는 지휘관이 손에 쥐고 있다.
+# 상자가 유리인 것은 안에 든 것이 열쇠라는 게 보여야 해서다.
+#
+# 커버가 문을 잠근 그림이고 이 컷이 열쇠를 잠근 그림이라 글의 앞뒤가 된다.
+# 헷갈렸던 것이 지휘관이라 알게 되는 얼굴도 지휘관이다.
+#
+# 주홍은 두 곳 — 손에 쥔 열쇠와 바깥 상자의 자물쇠. 같은 색이라 서로 짝인 것이 보인다.
+# 안쪽 열쇠와 안쪽 자물쇠, 스톨은 회색이다. 두 손을 쓰는 컷이라 지팡이는 뺐다.
+#
+# 뽑을 때 assets/images/athena-and-commander.png 를 참조로 첨부한다 → docs/ILLUST.md §9
+
+Draw a wide landscape illustration (about 3:2), in loose pencil sketch style,
+on a completely empty transparent canvas. Only the figures described below
+are drawn. Everything around them and behind them is empty transparent space,
+edge to edge, with no ground and no shadow. The pencil lines end crisply
+against the empty canvas, with no soft light or halo around any object.
+
+A cute 2.5-head-tall SD chibi young man called the Commander, clean-shaven
+and youthful, alone in the picture. He is clearly slim and lightly built, with
+narrow shoulders and thin limbs — only his face is round, with soft full
+cheeks. Short hair parted 6:4 to one side with softly flicked ends, covering
+the ears but not reaching the collar. Round thin metal-rimmed glasses, the
+frame drawn in plain grey line and left uncolored. Large gentle eyes with
+slightly downturned outer corners. He wears a neat fitted cleric robe with a
+broad collar and a waist cord, and a short plain stole.
+
+On the right sits a large clear glass box with thin metal edges, its lid held
+shut by a padlock on the front. Inside it sits one smaller glass box of the
+same kind, also shut with its own small padlock, and inside that smaller box
+lies a single old-fashioned key. All of it is easy to see through the glass.
+
+On the left the Commander leans in beside the big box, one hand resting on its
+lid. In his other hand, raised near his face and well away from the box, he
+holds up another old-fashioned key. He looks from that key toward the padlock
+of the big box with an easy smile, as if he has just understood which lock it
+opens.
+
+Seen at eye level from close by, the Commander from the waist up, so that his
+face, the key in his hand and both boxes all fit together across the wide
+frame. He and the boxes are the only things in the picture.
+
+Style: loose pencil sketch, monochrome graphite line art with light hatching.
+The entire drawing is grayscale EXCEPT one warm terracotta accent (#b8412e),
+used only on two things — the key in his raised hand and the padlock of the
+big outer box. Everything else, including his hair, his glasses, his robe and
+stole, both glass boxes, the small inner padlock and the key lying inside,
+stays grey. No writing or lettering anywhere in the image. The background is
+fully transparent.

@@ -1,0 +1,56 @@
+# athena-locked-door
+# 2026-12-23 · ChatGPT 이미지 생성
+#
+# 네 번째 글 「BitLocker 는 문을 잠그는 줄 알았습니다」의 커버.
+#
+# 제목 그대로 문을 잠근 그림이다. 다만 벽이 없다. 자물쇠는 멀쩡히 잠겨 있는데
+# 아테나가 문 옆으로 돌아 나와 있다. 비밀번호를 비교만 하던 SSD 가 뚫린 방식이 이것이다 —
+# 자물쇠를 푼 것이 아니라 확인을 건너뛰었다.
+# 문·자물쇠·돌아 나온 사람이 전부 구체적인 사물이라 해독할 것이 없다 → docs/ILLUST.md §6 athena-sieve
+#
+# 앵글 — 목록과 og:image 에서 작게 떠도 얼굴과 자물쇠가 보여야 해서 가까이서 본다.
+#
+# 금색은 두 곳 — 투구와 자물쇠. 브로치는 회색이다.
+# 같은 색 둘이 가까우면 한 물건으로 읽혀서 자물쇠를 아테나 반대편에 달았다 → athena-moving-jar 고친 기록
+# 올빼미는 어깨가 아니라 문틀 위에 앉힌다. 어깨가 문에 가릴 수 있어서다.
+#
+# 참조 이미지 없이 뽑는다. 문장만으로 그려지게 적었다.
+#
+# 결과 (2026-12-23) — 1536x1024, 완전 투명 59.4%, 밝은 반투명 0%.
+# 라이트·다크 배경색 위에 올려 확인했다. 목록 크기로 줄여도 얼굴과 자물쇠가 보인다.
+# 어긋난 자리 —
+#   - 가까이서 보라고 했는데 전신이 다 나오고 좌우가 많이 비었다. 문이 세로로 길어서다
+#   - 올빼미가 자물쇠가 아니라 앞을 내려다본다
+# 벽은 안 생겼고, 자물쇠는 주문대로 아테나 반대편에 달렸다. 금색도 두 곳뿐이다.
+
+Draw a wide landscape illustration (about 3:2), in loose pencil sketch style,
+on a completely empty transparent canvas. Only the figures described below
+are drawn. Everything around them and behind them is empty transparent space,
+edge to edge, with no ground and no shadow. The pencil lines end crisply
+against the empty canvas, with no soft light or halo around any object.
+
+A cute 2.5-head-tall SD chibi girl named Athena: shoulder-length wavy hair, a
+small Corinthian helmet worn like a hat, tilted back so her whole face is
+visible. Large round curious eyes. She wears a short sleeveless Greek chiton
+dress with a shoulder brooch and a waist cord, and simple sandals.
+
+A sturdy wooden door, shut tight in its plain wooden frame, stands all by
+itself with open air on both sides of the frame. A big heavy padlock hangs
+from an iron latch on the right-hand side of the door, firmly locked. Athena
+has simply walked around the door. She leans out from behind the left edge of
+the frame, one hand resting on it, her head, shoulders and arm in full view
+beside the door. She looks across at the padlock with wide round eyes and her
+mouth slightly open, surprised at how easy that was. Her palm-sized round owl
+sits on top of the door frame, bending down to look at the padlock with its
+head tilted.
+
+Seen at eye level from close by, so that her face is large on the left and the
+door with its padlock fills the right side of the wide frame. The door in its
+frame, the girl and the owl are the only things in the picture.
+
+Style: loose pencil sketch, monochrome graphite line art with light hatching.
+The entire drawing is grayscale EXCEPT one warm gold accent (#c9a227), used
+only on two things — her helmet and the padlock. Everything else, including
+her hair, her shoulder brooch, the owl, the door, the frame and the iron
+latch, stays grey. No writing or lettering anywhere in the image. The
+background is fully transparent.

@@ -1,11 +1,10 @@
 ---
 title: "BitLocker 는 문을 잠그는 줄 알았습니다"
-date: 2026-10-27T23:42:00+09:00
+date: 2026-12-23T01:07:00+09:00
 description: "출장 준비를 하다가 BitLocker 를 알게 됐습니다. 하드웨어가 문을 잠그는 기능인 줄 알았는데 아니었습니다. 그렇게 만든 SSD 는 따로 있었고, 비밀번호를 몰라도 열렸습니다."
-draft: true
+cover: images/athena-locked-door.png
+coverAlt: "자물쇠로 잠긴 문 옆으로 고개를 내민 아테나. 벽은 없고 문만 홀로 서 있다. 올빼미가 문틀 위에 앉아 있다"
 ---
-
-<!-- 초고 5판 (12-23 퇴고). 커버 그림이 아직 없다. 발행할 때 date 를 발행 시각으로 바꾼다 -->
 
 출장 준비로 장비 암호화를 챙기다가 BitLocker 를 알게 됐습니다. 궁금해서 조금 찾아봤습니다.
 
@@ -159,13 +158,13 @@ ShrinkLocker 는 BitLocker 를 켠 뒤 그 열쇠를 공격자에게 보내고, 
 BitLocker 는 디스크를 다시 적고, 그 열쇠를 상자에 넣어 잠급니다. 그래서 BitLocker 를 쓸 때
 챙길 것도 결국 열쇠입니다. **복구 비밀번호는 디스크 밖, 안전한 곳에 둡니다.**[^faq]
 
-[^faq]: Microsoft Learn, [BitLocker FAQ](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/faq). 열쇠 세 겹과 저장 위치, 일시 중단, PIN 처리, 복구, EFS 와의 차이, 파티션이 둘 필요한 이유가 모두 이 문서에 있습니다. 2026년 10월에 본 문서 기준입니다.
+[^faq]: Microsoft Learn, [BitLocker FAQ](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/faq). 열쇠 세 겹과 저장 위치, 일시 중단, PIN 처리, 복구, EFS 와의 차이, 파티션이 둘 필요한 이유가 모두 이 문서에 있습니다. 2026년 12월에 본 문서 기준입니다.
 
 [^ssd]: Carlo Meijer, Bernard van Gastel, [Self-encrypting deception: weaknesses in the encryption of solid state drives](https://www.ieee-security.org/TC/SP2019/papers/310.pdf), IEEE S&P 2019. 2018년 11월에 먼저 공개됐습니다. 글에서 말한 제품은 6절 첫머리의 Crucial MX100 입니다. 60% 는 1절의 숫자로, 살펴본 세 회사가 만든 SSD 의 비율입니다.
 
 [^adv]: MSRC, [ADV180028 — Guidance for configuring BitLocker to enforce software encryption](https://msrc.microsoft.com/update-guide/vulnerability/ADV180028) (2018).
 
-[^configure]: Microsoft Learn, [Configure BitLocker](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/configure). 하드웨어 암호화 정책을 따로 설정하지 않으면 지원 여부와 상관없이 소프트웨어 암호화를 씁니다. 2026년 10월에 본 문서 기준입니다.
+[^configure]: Microsoft Learn, [Configure BitLocker](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/configure). 하드웨어 암호화 정책을 따로 설정하지 않으면 지원 여부와 상관없이 소프트웨어 암호화를 씁니다. 2026년 12월에 본 문서 기준입니다.
 
 [^hw]: Microsoft, [Announcing hardware-accelerated BitLocker](https://techcommunity.microsoft.com/blog/windows-itpro-blog/announcing-hardware-accelerated-bitlocker/4474609). Windows 11 24H2 의 2025년 9월 업데이트부터 들어왔습니다. 지원하는 SoC 와 NVMe 드라이브를 갖춘 기기에서는 이 방식이 기본값이고, 암호화 방식은 XTS-AES-256 입니다.
 
@@ -179,7 +178,7 @@ BitLocker 는 디스크를 다시 적고, 그 열쇠를 상자에 넣어 잠급�
 
 [^libbde]: Joachim Metz, [BitLocker Drive Encryption (BDE) format](https://github.com/libyal/libbde/blob/main/documentation/BitLocker%20Drive%20Encryption%20(BDE)%20format.asciidoc). MS 가 공개한 명세가 아니라 역분석으로 정리한 문서입니다.
 
-[^countermeasures]: Microsoft Learn, [BitLocker countermeasures](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/countermeasures). 2026년 10월에 본 문서 기준입니다.
+[^countermeasures]: Microsoft Learn, [BitLocker countermeasures](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/countermeasures). 2026년 12월에 본 문서 기준입니다.
 
 [^dev0270]: Microsoft 보안 블로그, [Profiling DEV-0270: PHOSPHORUS' ransomware operations](https://www.microsoft.com/en-us/security/blog/2022/09/07/profiling-dev-0270-phosphorus-ransomware-operations/) (2022년 9월 7일).
 
