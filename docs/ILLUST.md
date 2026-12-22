@@ -474,7 +474,7 @@ Single centered subject with generous empty space around it.
 | `athena-and-commander.png` | 소개 페이지 | 2026-08-19 | 2.28MB → 268KB |
 | `athena-question.png` | 첫 글 도입 | 2026-08-21 | 1.53MB → 128KB |
 | `athena-published.png` | 첫 글 「그대로 발행돼」 | 2026-08-21 | 2.24MB → 236KB |
-| `athena-copies.png` | 첫 글 「원본은 설명을 고쳤는데」 | 2026-08-23 | 2.11MB → 230KB |
+| `athena-copies.png` | 첫 글 「`lipsum.com` 은 설명을 고쳤는데」 | 2026-08-23 | 2.11MB → 230KB |
 | `athena-signpost.png` | **두 번째 글 커버** | 2026-08-29 | 1.93MB → 186KB |
 | `athena-footprints.png` | 두 번째 글 「기본 배포는…」 | 2026-09-06 | 2.75MB → 315KB |
 | `commander-jars.png` | **세 번째 글 커버** | 2026-09-22 | 2.89MB → 344KB |
