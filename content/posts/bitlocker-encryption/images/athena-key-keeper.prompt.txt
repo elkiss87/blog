@@ -1,0 +1,53 @@
+# athena-key-keeper
+# 2026-12-30 · ChatGPT 이미지 생성
+#
+# 네 번째 글 「BitLocker 는 문을 잠그는 줄 알았습니다」 「메인보드는 BitLocker 를 모릅니다」 끝.
+# "디스크만 떼어 가면 남는 것은 암호문입니다" 문단 바로 뒤에 들어간다.
+#
+# TPM 은 문이 아니라 열쇠를 지키고, 지금 부팅이 잠글 때와 똑같은지만 본다.
+# 아테나가 그 문지기다. 무늬 띠 두 장을 나란히 대보고, 열쇠는 아직 손으로 누른 채 내주지 않는다.
+# 띠의 무늬는 둘이 똑같다. 글자 대신 도형이라 뭉개질 것이 없다.
+#
+# 금색은 두 곳 — 투구와 열쇠. 가까우면 한 물건으로 읽혀서 열쇠를 탁자 끝에 뒀다.
+# 참조 이미지 없이 뽑는다.
+#
+# 결과 (2026-12-30) — 1536x1024, 완전 투명 약 50%. 라이트·다크 배경색 위에 올려 확인했다.
+# 띠 두 장의 무늬가 같고 금색도 두 곳뿐이다.
+# 어긋난 자리 —
+#   - 주문하지 않은 안경을 쓰고 나왔다. 지휘관이 마음에 들어 해서 그대로 썼다.
+#     이 컷만의 소품이다. 아테나 설정(docs/ILLUST.md §6)에는 넣지 않는다
+#   - 돋보기가 띠 위가 아니라 얼굴 앞에 있다. 대보는 장면으로 읽힌다
+#   - 올빼미가 주먹만 하지 않고 크다
+
+Draw a wide landscape illustration (about 3:2), in loose pencil sketch style,
+on a completely empty transparent canvas. Only the figures described below
+are drawn. Everything around them and behind them is empty transparent space,
+edge to edge, with no ground and no shadow. The pencil lines end crisply
+against the empty canvas, with no soft light or halo around any object.
+
+A cute 2.5-head-tall SD chibi girl named Athena: shoulder-length wavy hair, a
+small Corinthian helmet worn like a hat, tilted back so her whole face is
+visible. Large round curious eyes. She wears a short sleeveless Greek chiton
+dress with a shoulder brooch and a waist cord.
+
+She sits behind a plain wooden counter like a careful gatekeeper. On the
+counter in front of her lie two long paper strips, one directly above the
+other. Both strips carry the very same row of four simple shapes: a circle, a
+square, a triangle, a circle. She leans over them and compares them through a
+round magnifying glass held in one hand, her brow slightly furrowed in
+concentration. Her other hand rests flat on top of a single large
+old-fashioned key at the far right end of the counter, keeping it there until
+she is sure. Her palm-sized round owl stands on the counter at the left end
+of the strips, bending down to check them too.
+
+Seen at eye level from a little above the counter. Athena is in the middle,
+cropped at the waist by the counter, and the counter spans the wide frame from
+side to side with only a narrow empty margin. The girl, the owl, the counter
+and the things on it are the only things in the picture.
+
+Style: loose pencil sketch, monochrome graphite line art with light hatching.
+The entire drawing is grayscale EXCEPT one warm gold accent (#c9a227), used
+only on two things — her helmet and the large key. Everything else, including
+her hair, her shoulder brooch, the owl, the counter, the magnifying glass, the
+paper strips and their shapes, stays grey. No writing or lettering anywhere in
+the image. The background is fully transparent.
