@@ -463,7 +463,7 @@ Single centered subject with generous empty space around it.
 
 ## 12. 그린 것 — 기록
 
-열하나 다 1536×1024 (3:2), 투명 PNG 다.
+열둘 다 1536×1024 (3:2), 투명 PNG 다.
 
 **`commander-jars` 가 어두운 배경을 달고 있다고 적었던 것은 틀렸다** (2026-09-23 정정).
 미리보기가 투명을 검게 깔아 보여준 착시였다. 알파로 재면 "반투명하면서 어두운" 픽셀이 0.0% 다.
@@ -482,6 +482,7 @@ Single centered subject with generous empty space around it.
 | `athena-pointer-tag.png` | 세 번째 글 「예약으로 막고, 포인터로 고쳤습니다」 | 2026-09-24 | 2.25MB |
 | `athena-rule-plaque.png` | 세 번째 글 「둘 다 맞는 선택이었습니다」 | 2026-09-26 | 2.54MB |
 | `athena-locked-door.png` | **네 번째 글 커버** | 2026-12-23 | 2.39MB |
+| `commander-nested-boxes.png` | 네 번째 글 「열쇠는 디스크 안에 들어 있었습니다」 | 2026-12-29 | 2.62MB |
 
 공용인 `athena-and-commander` 만 `assets/images/` 에 있고, 나머지는 각자 글 폴더
 (`content/posts/<글>/images/`)에 있다 (2026-09-24 부터). 먼저 잰 여섯 장은 원본 합계 12.8MB 가 배포본에서 1,353KB 다.

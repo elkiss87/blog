@@ -1,5 +1,5 @@
 # commander-nested-boxes
-# 2026-12-23 · 프롬프트만 써뒀다. 그림은 아직 없다 (이미지 생성 한도를 다 써서 미뤘다)
+# 2026-12-29 · ChatGPT 이미지 생성 (프롬프트는 2026-12-23 에 써뒀다)
 #
 # 네 번째 글 「BitLocker 는 문을 잠그는 줄 알았습니다」 「열쇠는 디스크 안에 들어 있었습니다」.
 # "상자만 바꿔 끼웁니다" 문단 바로 뒤에 들어간다.
@@ -15,6 +15,17 @@
 # 안쪽 열쇠와 안쪽 자물쇠, 스톨은 회색이다. 두 손을 쓰는 컷이라 지팡이는 뺐다.
 #
 # 뽑을 때 assets/images/athena-and-commander.png 를 참조로 첨부한다 → docs/ILLUST.md §9
+#
+# 고친 기록 (2026-12-29, 뽑기 전)
+#   - 커버가 "가까이서" 만으로는 전신에 좌우 여백이 넓게 나왔다. 왼쪽 반은 인물, 오른쪽 반은 상자로
+#     화면을 채우라고 자리를 정해줬다
+#   - 참조 그림의 스톨에 주홍 테두리가 있어서, 이 컷의 스톨은 무늬 없는 회색이라고 적었다
+#
+# 결과 (2026-12-29) — 1536x1024, 완전 투명 약 47%. 라이트·다크 배경색 위에 올려 확인했다.
+# 상자 두 겹, 안쪽 열쇠, 주홍 두 곳이 주문대로 나왔다. 인물과 상자가 화면을 반씩 채운다.
+# 어긋난 자리 —
+#   - 큰 상자가 인물만큼 높지 않고 절반쯤이다. 안이 잘 보여서 그대로 썼다
+#   - 다크에서 유리 안쪽에 옅은 회색이 얼룩져 보인다. 상자 안에만 있어 유리로 읽힌다
 
 Draw a wide landscape illustration (about 3:2), in loose pencil sketch style,
 on a completely empty transparent canvas. Only the figures described below
@@ -29,7 +40,8 @@ cheeks. Short hair parted 6:4 to one side with softly flicked ends, covering
 the ears but not reaching the collar. Round thin metal-rimmed glasses, the
 frame drawn in plain grey line and left uncolored. Large gentle eyes with
 slightly downturned outer corners. He wears a neat fitted cleric robe with a
-broad collar and a waist cord, and a short plain stole.
+broad collar and a waist cord, and a short stole in plain grey with no pattern
+and no colored trim.
 
 On the right sits a large clear glass box with thin metal edges, its lid held
 shut by a padlock on the front. Inside it sits one smaller glass box of the
@@ -42,9 +54,11 @@ holds up another old-fashioned key. He looks from that key toward the padlock
 of the big box with an easy smile, as if he has just understood which lock it
 opens.
 
-Seen at eye level from close by, the Commander from the waist up, so that his
-face, the key in his hand and both boxes all fit together across the wide
-frame. He and the boxes are the only things in the picture.
+Seen at eye level from close by and cropped at his waist. The Commander fills
+the left half of the frame and the big glass box fills the right half, nearly
+as tall as he is, so that together they span the wide frame from side to side
+with only a narrow empty margin. He and the boxes are the only things in the
+picture.
 
 Style: loose pencil sketch, monochrome graphite line art with light hatching.
 The entire drawing is grayscale EXCEPT one warm terracotta accent (#b8412e),
