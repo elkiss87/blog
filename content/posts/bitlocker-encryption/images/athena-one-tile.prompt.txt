@@ -1,0 +1,54 @@
+# athena-one-tile
+# 2026-12-30 · ChatGPT 이미지 생성
+#
+# 네 번째 글 「BitLocker 는 문을 잠그는 줄 알았습니다」 「섹터에는 남는 자리가 없었습니다」.
+# "시간이 알려줄 거라고 적었습니다" 문단 뒤, "시간은 이렇게 흘렀습니다" 앞에 들어간다.
+#
+# 디퓨저는 한 비트만 바뀌어도 섹터 전체로 번지게 섞는다. 타일 하나를 눌렀는데 판 전체가 뒤섞인다.
+# 판의 그림은 올빼미 얼굴이다. 뒤섞인 것이 한눈에 보이려면 원래 무엇이었는지 알아볼 수 있어야 한다.
+# 올빼미가 제 얼굴이 흐트러진 것을 보고 놀란다.
+#
+# 금색은 두 곳 — 투구와 건드린 타일 하나. 가까우면 한 물건으로 읽혀서 타일은 판 아래쪽에 뒀다.
+# 참조 이미지 없이 뽑는다.
+#
+# 결과 (2026-12-30) — 1536x1024, 완전 투명 약 37%. 라이트·다크 배경색 위에 올려 확인했다.
+# 판 전체가 뒤섞였고 금색도 두 곳뿐이다. 지휘관이 마음에 들어 했다.
+# 어긋난 자리 —
+#   - 눈과 부리가 하나씩 더 나와서 조각을 맞춰도 한 마리가 안 된다. 뒤섞였다는 뜻은 그대로 읽힌다
+
+Draw a wide landscape illustration (about 3:2), in loose pencil sketch style,
+on a completely empty transparent canvas. Only the figures described below
+are drawn. Everything around them and behind them is empty transparent space,
+edge to edge, with no ground and no shadow. The pencil lines end crisply
+against the empty canvas, with no soft light or halo around any object.
+
+A cute 2.5-head-tall SD chibi girl named Athena: shoulder-length wavy hair, a
+small Corinthian helmet worn like a hat, tilted back so her whole face is
+visible, both eyes clear and bare. Large round curious eyes. She wears a short
+sleeveless Greek chiton dress with a shoulder brooch and a waist cord, and
+simple sandals.
+
+On the right stands a big square wooden picture board, as tall as she is, made
+of sixteen square tiles in four rows of four. The tiles were once a portrait
+of a round owl, and now the whole portrait is scrambled: every tile is out of
+place, some turned sideways, so an eye, the beak and pieces of wing and
+feathers show up in the wrong spots all over the board. A few tiles are still
+hopping out of their places.
+
+On the left Athena has just touched one single tile in the bottom row with
+the tip of one finger. She freezes with her finger still on that tile, looking
+up at the whole scrambled board with wide eyes and her mouth open in surprise.
+Her palm-sized round owl sits on her shoulder, staring at its own jumbled
+portrait in shock.
+
+Seen at eye level. Athena fills the left half of the frame, shown full body,
+and the board fills the right half, so that together they span the wide frame
+from side to side with only a narrow empty margin. The girl, the owl and the
+board are the only things in the picture.
+
+Style: loose pencil sketch, monochrome graphite line art with light hatching.
+The entire drawing is grayscale EXCEPT one warm gold accent (#c9a227), used
+only on two things — her helmet and the one tile under her fingertip.
+Everything else, including her hair, her shoulder brooch, the owl, the board
+and all the other tiles, stays grey. No writing or lettering anywhere in the
+image. The background is fully transparent.
